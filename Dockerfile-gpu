@@ -65,7 +65,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends wget ca-certifi
     && apt-get purge -y wget && apt-get autoremove -y \
     && apt-get clean && rm -rf /var/lib/apt/lists/*
 
-RUN printf '#!/bin/sh\nexport LD_LIBRARY_PATH_NV="$LD_LIBRARY_PATH"\nexec vglrun /opt/ilastik/run_ilastik.sh "$@"\n' \
+RUN printf '#!/bin/sh\nexport LD_LIBRARY_PATH_NV="$LD_LIBRARY_PATH"\nexec /opt/ilastik/run_ilastik.sh "$@"\n' \
         > /usr/local/bin/ilastik-entrypoint-vgl \
     && chmod +x /usr/local/bin/ilastik-entrypoint-vgl
 
