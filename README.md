@@ -20,6 +20,9 @@ Images are published to
 
 The GPU-enabled builds are distributed with NVidia's CUDA toolkit.
 
+Note: prior to November 2026, images were built with apptainer. A copy of these images for version 1.4.2 of illastik remain available 
+with the `1.4.2-orsa-` tags.
+
 ## Building a new image version
 
 The images are built and pushed by the GitHub Actions workflow
